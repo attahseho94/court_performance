@@ -20,11 +20,11 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;p
 footer{color:var(--muted);font-size:12px;margin-top:20px}
 @media(max-width:700px){.grid,.exercise-grid{grid-template-columns:1fr}.profile{gap:7px}.metric{padding:11px}.metric strong{font-size:20px}}
 .prescription{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}.prescription div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px}.prescription small{display:block;color:var(--muted);font-size:12px}.prescription strong{display:block;font-size:20px;margin-top:5px}@media(max-width:550px){.prescription{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.cp-demo{margin:12px 0;max-width:420px}.cp-demo img{display:block;width:100%;height:auto;border-radius:12px}.cp-demo figcaption{font-size:12px;color:var(--muted);margin-top:6px}</style>
+.cp-demo{margin:12px 0;width:100%;max-width:420px;min-width:0}.cp-demo img{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;object-position:center;border-radius:12px;background:#101010}.cp-demo figcaption{font-size:12px;color:var(--muted);margin-top:6px}</style>
 </head>
 <body>
 <header>
- <span class="tag">V3.4 · IN-SEASON · NATIONALE 3</span>
+ <span class="tag">V3.4.1 · IN-SEASON · NATIONALE 3</span>
  <h1>COURT PERFORMANCE</h1>
  <p>Ton tableau de bord de préparation physique et de progression.</p>
 </header>
@@ -144,7 +144,7 @@ document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
  b.classList.add('active');$(b.dataset.tab).classList.add('active');
 }));
 const demoFiles={'Squat barre':'squat-barre','Développé couché':'developpe-couche','Rowing haltères':'rowing-haltere','Soulevé de terre roumain':'rdl','Mollets debout':'mollets-debout','Ab wheel':'ab-wheel'};
-function exerciseDemo(name){return `<figure class="cp-demo"><img src="${demoFiles[name]}.gif" alt="${esc(name)} : démonstration animée de profil avec repères articulaires verts" width="413" height="403" loading="lazy"><figcaption>Animation IA · repères indicatifs, non mesurés. Amplitude adaptée à ta mobilité.</figcaption></figure>`;}
+function exerciseDemo(name){return `<figure class="cp-demo"><img src="${demoFiles[name]}.gif?v=341" alt="${esc(name)} : démonstration animée de profil avec repères articulaires verts" loading="lazy"><figcaption>Animation IA · repères indicatifs, non mesurés. Amplitude adaptée à ta mobilité.</figcaption></figure>`;}
 const exerciseLibrary=[
  {name:'Mollets debout',group:'Jambes',muscles:'Mollets',goal:'Renforcer les chevilles',start:'Avant-pieds sur une marche stable.',move:'Monte sur les pointes puis redescends avec contrôle.',breath:'Respire régulièrement.',errors:'Rebondir ou perdre l’équilibre.',basket:'Force des appuis.'},
  {name:'Ab wheel',group:'Gainage',muscles:'Abdominaux, épaules',goal:'Contrôle du tronc',start:'À genoux, mains sur la roue.',move:'Avance la roue sans creuser le dos puis reviens avec contrôle.',breath:'Respire sans relâcher le gainage.',errors:'Cambrer les lombaires, aller trop loin.',basket:'Stabilité du tronc.'},
